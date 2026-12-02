@@ -1,15 +1,18 @@
 """Entry for the make.fun contest "Name the Final Boss".
 
 The program writes one original final boss name to entry.txt in the
-output directory. The name is a single invented word chosen to land
-hard when spoken aloud: a lament sung at the last door of the game,
-short enough to repeat days later and heavy enough to threaten.
-The write is deterministic, so two runs produce the same bytes.
+output directory. The name pairs an invented proper name with the
+umbra, the darkest core of an eclipse: a being whose shadow is
+total, heavy to say aloud, easy to repeat days later, and sized
+for the last encounter without explaining itself. It was picked
+over a field of rival names for epic sound first, then memory,
+fit, and freshness. The write is deterministic, so two runs
+produce the same bytes.
 """
 
 import os
 
-NAME = "THRENODY"
+NAME = "Gorrun, the Umbra"
 
 
 def output_path() -> str:
