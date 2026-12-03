@@ -4,7 +4,7 @@ The program writes one original final boss name to entry.txt in the
 output directory. The name gives the last encounter a named figure
 and a sentence it carries out: Kazmor, the Hangman of Heavens. The
 hard two-beat name lands when spoken aloud, the gallows image over
-the heavens repeats days later without effort, and the scale needs
+the heavens returns days later without effort, and the scale needs
 no lore to read. It won a judged tournament against the previous
 entry and the strongest rival names on epic sound first, then
 memory, fit, and freshness. The write is deterministic, so two
