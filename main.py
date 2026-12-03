@@ -2,7 +2,7 @@
 
 The program writes one original final boss name to entry.txt in the
 output directory. The name states the largest ending a game can
-hold: time itself dies. Three hard beats carry the threat aloud,
+hold: time itself dies. Three hard beats carry its threat aloud,
 the phrase repeats days later without effort, and the scale needs
 no lore to read. It won a judged tournament against the previous
 entry and the strongest rival names on epic sound first, then
