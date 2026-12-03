@@ -1,18 +1,18 @@
 """Entry for the make.fun contest "Name the Final Boss".
 
 The program writes one original final boss name to entry.txt in the
-output directory. The name pairs an invented proper name with the
-umbra, the darkest core of an eclipse: a being whose shadow is
-total, heavy to say aloud, easy to repeat days later, and sized
-for the last encounter without explaining itself. It was picked
-over a field of rival names for epic sound first, then memory,
-fit, and freshness. The write is deterministic, so two runs
-produce the same bytes.
+output directory. The name states the largest ending a game can
+hold: time itself dies. Three hard beats carry the threat aloud,
+the phrase repeats days later without effort, and the scale needs
+no lore to read. It won a judged tournament against the previous
+entry and the strongest rival names on epic sound first, then
+memory, fit, and freshness. The write is deterministic, so two
+runs produce the same bytes.
 """
 
 import os
 
-NAME = "Gorrun, the Umbra"
+NAME = "Death of Time"
 
 
 def output_path() -> str:

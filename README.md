@@ -9,9 +9,9 @@ https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d
 
 `main.py` writes one original final boss name to `/output/entry.txt`
 (or to `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set).
-The name is a single invented word, picked to sound epic spoken
-aloud, stay memorable days later, and fit the last encounter of a
-game without explaining itself.
+The name is three words, picked to sound epic spoken aloud, stay
+memorable days later, and fit the last encounter of a game
+without explaining itself: time itself dies.
 
 Run it with:
 
